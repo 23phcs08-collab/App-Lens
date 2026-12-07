@@ -46,7 +46,7 @@ Step 5. Open the dashboard
 Open a browser and go to http://127.0.0.1:5000
 Step 6. Use it
 1.  The Dashboard tab shows the whole system.
-2.  1.  Type an application name in the search box and press Enter to open its profile.
+2.  Type an application name in the search box and press Enter to open its profile.
 3.  Use the Pause, Resume, Terminate and Renice buttons in the process table to control it.
 4.  Click CSV or JSON at the top to download a report.
  Step 7. Test it with load (optional)
